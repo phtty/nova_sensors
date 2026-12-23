@@ -6,8 +6,8 @@
 	(paper "A3")
 	(title_block
 		(title "诺瓦传感器驱动板")
-		(date "2026-09-29")
-		(rev "V1.0.0")
+		(date "2026-12-21")
+		(rev "V1.1.0")
 		(company "重庆创迪科技发展有限公司")
 	)
 	(lib_symbols
@@ -7340,6 +7340,42 @@
 			(embedded_fonts no)
 		)
 	)
+	(rectangle
+		(start 257.81 189.23)
+		(end 299.72 214.63)
+		(stroke
+			(width 0)
+			(type dash)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "2bcced75-b78a-4ad7-8139-2ce67b808d33")
+	)
+	(rectangle
+		(start 212.09 220.98)
+		(end 300.99 246.38)
+		(stroke
+			(width 0)
+			(type dash)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "574e2d6b-1dd6-413f-8838-f17db10243a0")
+	)
+	(rectangle
+		(start 212.09 189.23)
+		(end 255.27 214.63)
+		(stroke
+			(width 0)
+			(type dash)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "5e3e0255-b9be-4d42-abc1-e12411d08e85")
+	)
 	(text "MOUNT PAD"
 		(exclude_from_sim no)
 		(at 348.742 261.366 0)
@@ -7361,6 +7397,17 @@
 			)
 		)
 		(uuid "79bf9e89-6cab-42d5-9c27-7d0d312f3052")
+	)
+	(text "light"
+		(exclude_from_sim no)
+		(at 256.794 243.078 0)
+		(effects
+			(font
+				(size 2.54 2.54)
+				(thickness 0.3175)
+			)
+		)
+		(uuid "7a0afa92-677c-4db9-aac1-2627f72f38b8")
 	)
 	(text "POWER"
 		(exclude_from_sim no)
@@ -7406,6 +7453,17 @@
 		)
 		(uuid "ac3747af-0e34-409e-a7b5-7462d51687ee")
 	)
+	(text "humidity"
+		(exclude_from_sim no)
+		(at 271.018 211.582 0)
+		(effects
+			(font
+				(size 2.54 2.54)
+				(thickness 0.3175)
+			)
+		)
+		(uuid "b25d8523-8090-4869-8c13-53794724e572")
+	)
 	(text "485"
 		(exclude_from_sim no)
 		(at 297.942 114.046 0)
@@ -7427,6 +7485,17 @@
 			)
 		)
 		(uuid "c6e92597-42c7-4fc1-be8b-1612dfdccc57")
+	)
+	(text "temperature"
+		(exclude_from_sim no)
+		(at 227.076 211.836 0)
+		(effects
+			(font
+				(size 2.54 2.54)
+				(thickness 0.3175)
+			)
+		)
+		(uuid "d4ef64e8-dee3-406e-9ce1-4bf2662e40cd")
 	)
 	(junction
 		(at 88.9 255.27)
@@ -15237,8 +15306,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "1K5/±1%"
-			(at 275.59 205.232 0)
+		(property "Value" "100k/±1%"
+			(at 276.352 207.01 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16512,7 +16581,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "Conn_01x04_Socket"
+		(property "Value" "MSBT_1x04_P5.08"
 			(at 350.52 232.4099 0)
 			(hide yes)
 			(show_name no)
@@ -16587,10 +16656,9 @@
 		(on_board yes)
 		(in_pos_files no)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "34487c3f-873e-41c6-ba7d-23fa467a963f")
 		(property "Reference" "H1"
-			(at 236.22 264.1599 0)
+			(at 232.41 262.382 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17467,10 +17535,9 @@
 		(on_board yes)
 		(in_pos_files no)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "438a4ecd-d3dc-4379-95d8-da9f9b2e829c")
 		(property "Reference" "H2"
-			(at 247.65 264.1599 0)
+			(at 243.84 262.382 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17734,7 +17801,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "Conn_01x04_Socket"
+		(property "Value" "MSBT_1x04_P5.08"
 			(at 401.32 232.4099 0)
 			(hide yes)
 			(show_name no)
@@ -17979,7 +18046,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "Conn_01x02_Socket"
+		(property "Value" "MSBT_1x02_P5.08"
 			(at 249.936 229.616 0)
 			(hide yes)
 			(show_name no)
@@ -18310,7 +18377,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "Conn_01x03_Socket"
+		(property "Value" "MSBT_1x03_P5.08"
 			(at 176.53 173.9899 0)
 			(hide yes)
 			(show_name no)
@@ -18459,10 +18526,9 @@
 		(on_board yes)
 		(in_pos_files no)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "5165552d-ab7e-4744-ab1e-d3001eef0e94")
 		(property "Reference" "H4"
-			(at 270.51 264.1599 0)
+			(at 266.7 262.382 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -19900,7 +19966,7 @@
 				)
 			)
 		)
-		(property "Value" "Conn_01x04_Socket"
+		(property "Value" "XH2.54_1x04"
 			(at 119.38 118.618 0)
 			(hide yes)
 			(show_name no)
@@ -20077,7 +20143,7 @@
 				)
 			)
 		)
-		(property "Footprint" "nova_sensors:Fuse_2920_7451Metric"
+		(property "Footprint" "nova_sensors:Fuse_2512_6332Metric"
 			(at 63.5 222.758 90)
 			(hide yes)
 			(show_name no)
@@ -20147,7 +20213,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "Conn_01x03_Socket"
+		(property "Value" "MSBT_1x03_P5.08"
 			(at 353.06 66.0399 0)
 			(hide yes)
 			(show_name no)
@@ -20389,7 +20455,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "Conn_01x02_Socket"
+		(property "Value" "MSBT_1x02_P5.08"
 			(at 386.08 138.43 0)
 			(hide yes)
 			(show_name no)
@@ -20716,7 +20782,7 @@
 				)
 			)
 		)
-		(property "Value" "2P"
+		(property "Value" "MSBT_1x02_P5.08"
 			(at 53.975 218.44 0)
 			(hide yes)
 			(show_name no)
@@ -22313,7 +22379,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "Conn_01x02_Socket"
+		(property "Value" "MSBT_1x02_P5.08"
 			(at 249.936 197.866 0)
 			(hide yes)
 			(show_name no)
@@ -23205,10 +23271,9 @@
 		(on_board yes)
 		(in_pos_files no)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "ade93b9d-a96f-48a6-af67-03a048eba91d")
 		(property "Reference" "H3"
-			(at 259.08 264.1599 0)
+			(at 255.27 262.382 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -24277,7 +24342,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "Conn_01x02_Socket"
+		(property "Value" "MSBT_1x02_P5.08"
 			(at 294.64 229.87 0)
 			(hide yes)
 			(show_name no)
@@ -25056,7 +25121,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "Conn_01x03_Socket"
+		(property "Value" "MSBT_1x03_P5.08"
 			(at 353.06 73.6599 0)
 			(hide yes)
 			(show_name no)
@@ -25140,7 +25205,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "1K5/±1%"
+		(property "Value" "10K/±1%"
 			(at 220.472 205.486 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26101,7 +26166,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "Conn_01x02_Socket"
+		(property "Value" "MSBT_1x02_P5.08"
 			(at 294.64 198.12 0)
 			(hide yes)
 			(show_name no)
@@ -27325,7 +27390,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "Conn_01x02_Socket"
+		(property "Value" "MSBT_1x02_P5.08"
 			(at 288.29 135.89 0)
 			(hide yes)
 			(show_name no)

@@ -280,7 +280,7 @@
       "internal_id": "",
       "mfg": "",
       "mpn": "",
-      "sch_revision": "V1.0.0"
+      "sch_revision": "V1.1.0"
     },
     "layer_pairs": [],
     "layer_presets": [],
@@ -596,7 +596,7 @@
       "netlist": "",
       "plot": "produc/",
       "specctra_dsn": "",
-      "step": "",
+      "step": "produc/nova_sensors/3d model.step",
       "vrml": ""
     },
     "page_layout_descr_file": ""
@@ -755,7 +755,7 @@
         "uuid": "eb470288-4665-4cf2-a36a-110564d842a4"
       }
     ],
-    "used_designators": "#FLG1-6,#PWR1-52,C1-46,D1-21,F1-2,H1-5,J1-14,L1-2,R1-28,SW1-3,U1-7,Y1-2",
+    "used_designators": "#FLG1-4,#PWR1-52,C1-33,C36-44,D1-20,F1,H1-5,J1-13,L1,R1-22,SW1-3,U1-6,Y1-2",
     "variants": []
   },
   "sheets": [
